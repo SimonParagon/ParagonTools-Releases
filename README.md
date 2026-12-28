@@ -1,6 +1,6 @@
 # Paragon Tools
 
-A small Windows tray toolbox for IT work: passwords, 2FA codes, network
+A lightweight Windows tray toolbox for IT professionals: passwords, 2FA codes, network
 details, ping, a speed test, IP and WiFi scanners, notes and a packet
 capture.
 
