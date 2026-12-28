@@ -1,7 +1,8 @@
 # Paragon Tools
 
 A small Windows tray toolbox for IT work: passwords, 2FA codes, network
-details, ping, a speed test, an IP scanner, notes and a packet capture.
+details, ping, a speed test, IP and WiFi scanners, notes and a packet
+capture.
 
 Click the tray icon for a popup just above the taskbar, or open the main
 window for more room. It follows Windows light and dark mode.
