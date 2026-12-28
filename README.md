@@ -12,7 +12,7 @@ window for more room. It follows Windows light and dark mode.
   <img src="screenshots/popup-ping-dark.png" width="380" alt="The tray popup graphing pings, in dark mode">
 </p>
 
-**Latest version: 0.14.0.** [Download it](../../releases/latest), or see
+**Latest version: 0.15.0.** [Download it](../../releases/latest), or see
 [what's new](../../releases).
 
 ## Tools
@@ -57,6 +57,19 @@ services. Open a device's website, Remote Desktop, shared folders or SSH in
 one click. Save a scan and compare a later one with it to see what changed.
 
 ![IP Scanner results](screenshots/ip-scanner.png)
+
+### WiFi Scanner
+
+The WiFi networks around you, with each access point's name, signal,
+channel, width, security and WiFi generation, plus how many clients it has
+and how busy its channel is. A signal meter follows the connection's strength as
+you walk around, to find where it drops. A channel graph shows which
+networks share the air, each access point's radios are grouped together,
+and the signal's graph marks each time the connection roamed to another
+access point. Give radios and access points names of your own to tell them
+apart.
+
+![WiFi Scanner's table of networks](screenshots/wifi-scanner.png)
 
 ### Speed Test
 
